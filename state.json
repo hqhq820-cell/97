@@ -1,1 +1,1 @@
-{"state": "live", "live": true, "diag": {"http": 200, "size": 97031, "title": "大big-快手直播", "has_hls": true, "has_stream": true}, "start_notified_date": "2026-12-20"}
+{"state": "off", "live": false, "diag": {"http": 200, "size": 59849, "title": "大big-快手直播", "has_hls": false, "has_stream": false}, "start_notified_date": "2026-12-22"}
