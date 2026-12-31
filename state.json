@@ -1,1 +1,1 @@
-{"state": "off", "live": false, "diag": {"http": 200, "size": 59847, "title": "大big-快手直播", "has_hls": false, "has_stream": false}, "start_notified_date": "2026-12-30"}
+{"state": "off", "live": false, "diag": {"http": 0, "size": 0, "title": "", "has_hls": false, "has_stream": false, "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"}, "start_notified_date": "2026-12-31"}
